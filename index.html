@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Example Tabs - Docs Demo</title>
+    <meta name="description" content="Documentation-style code blocks with tabs (npm/yarn/pnpm,HTML/CSS/JS), a copy button, and tab choices that sync across every block on the page. ">
+    <meta name="author" content="MetaSkillsGroup">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="DocsKit home">
+        <svg class="brand-logo" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#5b5bf0"/>
+          <path d="M13 10l-6 6 6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M19 10l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+        </svg>
+        <span class="brand-name">DocsKit</span>
+      </a>
+      <nav class="site-nav" aria-label="Page sections">
+        <a href="#install">Install</a>
+        <a href="#run">Run</a>
+        <a href="#basics">Basics</a>
+        <a href="#other-languages">Languages</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <section class="hero">
+      <p class="eyebrow">Getting started</p>
+      <h1>Code tabs that remember your choice</h1>
+      <p class="lead">Pick <code>pnpm</code> once and every install command on this page switches with you. Reload the page and your choice is still there.</p>
+    </section>
+
+    <section id="install" class="doc-section">
+      <h2>Install</h2>
+      <p>Add the package to your project with the package manager you already use. Click a tab below and watch the next block too.</p>
+
+      <div class="code-group" data-group="package-manager">
+        <div class="code-header">
+          <div class="code-tabs" role="tablist" aria-label="Package manager">
+            <button class="code-tab" role="tab" type="button" data-tab="npm">npm</button>
+            <button class="code-tab" role="tab" type="button" data-tab="yarn">yarn</button>
+            <button class="code-tab" role="tab" type="button" data-tab="pnpm">pnpm</button>
+          </div>
+          <button class="copy-btn" type="button" aria-label="Copy code">
+            <svg class="icon icon-copy"><use href="#i-copy"/></svg>
+            <svg class="icon icon-check"><use href="#i-check"/></svg>
+            <span class="copy-label" aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <div class="code-file"><svg class="icon"><use href="#i-file"/></svg><span class="code-file-name"></span></div>
+        <div class="code-panels">
+          <div class="code-panel" role="tabpanel" data-tab="npm" data-lang="bash" data-file="terminal"><pre tabindex="0"><code>npm install msg-ui-kit</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="yarn" data-lang="bash" data-file="terminal"><pre tabindex="0"><code>yarn add msg-ui-kit</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="pnpm" data-lang="bash" data-file="terminal"><pre tabindex="0"><code>pnpm add msg-ui-kit</code></pre></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="run" class="doc-section">
+      <h2>Run the dev server</h2>
+      <p>This block shares the same group as the one above, so it already shows your package manager. The commented line is highlighted, and the copy button skips the colours and copies plain text.</p>
+
+      <div class="code-group" data-group="package-manager">
+        <div class="code-header">
+          <div class="code-tabs" role="tablist" aria-label="Package manager">
+            <button class="code-tab" role="tab" type="button" data-tab="npm">npm</button>
+            <button class="code-tab" role="tab" type="button" data-tab="yarn">yarn</button>
+            <button class="code-tab" role="tab" type="button" data-tab="pnpm">pnpm</button>
+          </div>
+          <button class="copy-btn" type="button" aria-label="Copy code">
+            <svg class="icon icon-copy"><use href="#i-copy"/></svg>
+            <svg class="icon icon-check"><use href="#i-check"/></svg>
+            <span class="copy-label" aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <div class="code-file"><svg class="icon"><use href="#i-file"/></svg><span class="code-file-name"></span></div>
+        <div class="code-panels">
+          <div class="code-panel" role="tabpanel" data-tab="npm" data-lang="bash" data-file="terminal"><pre tabindex="0"><code># start the dev server on port 3000
+npm run dev -- --port 3000</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="yarn" data-lang="bash" data-file="terminal"><pre tabindex="0"><code># start the dev server on port 3000
+yarn dev --port 3000</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="pnpm" data-lang="bash" data-file="terminal"><pre tabindex="0"><code># start the dev server on port 3000
+pnpm dev --port 3000</code></pre></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="basics" class="doc-section">
+      <h2>Your first button</h2>
+      <p>Three files, one tab each. This block has line numbers turned on with <code>data-line-numbers</code>. The last line of the JS tab is long on purpose, so you can try the sideways scroll.</p>
+
+      <div class="code-group" data-group="language" data-line-numbers>
+        <div class="code-header">
+          <div class="code-tabs" role="tablist" aria-label="Language">
+            <button class="code-tab" role="tab" type="button" data-tab="html">HTML</button>
+            <button class="code-tab" role="tab" type="button" data-tab="css">CSS</button>
+            <button class="code-tab" role="tab" type="button" data-tab="js">JS</button>
+          </div>
+          <button class="copy-btn" type="button" aria-label="Copy code">
+            <svg class="icon icon-copy"><use href="#i-copy"/></svg>
+            <svg class="icon icon-check"><use href="#i-check"/></svg>
+            <span class="copy-label" aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <div class="code-file"><svg class="icon"><use href="#i-file"/></svg><span class="code-file-name"></span></div>
+        <div class="code-panels">
+          <div class="code-panel" role="tabpanel" data-tab="html" data-lang="html" data-file="index.html"><pre tabindex="0"><code>&lt;!-- A button the script can find --&gt;
+&lt;button class="btn" id="hello"&gt;Say hello&lt;/button&gt;
+&lt;p class="note" id="output"&gt;Nothing clicked yet&lt;/p&gt;</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="css" data-lang="css" data-file="style.css"><pre tabindex="0"><code>/* Button styles */
+.btn {
+  padding: 10px 18px;
+  color: #ffffff;
+  background: #5b5bf0;
+  border: 0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+  .btn { width: 100%; }
+}</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="js" data-lang="js" data-file="script.js"><pre tabindex="0"><code>// Show a message when the button is clicked
+const button = document.querySelector("#hello");
+const output = document.querySelector("#output");
+let count = 0;
+
+button.addEventListener("click", () =&gt; {
+  count += 1;
+  output.textContent = "Clicked " + count + " time(s). This line is deliberately very long so that you can see the block scroll sideways on small screens.";
+});</code></pre></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="other-languages" class="doc-section">
+      <h2>Fetch some data</h2>
+      <p>Same <code>language</code> group, different tabs. Choosing <strong>JS</strong> here also switches the block above. Choosing <strong>Python</strong> only changes this block, since the one above has no Python tab. This one has no line numbers.</p>
+
+      <div class="code-group" data-group="language">
+        <div class="code-header">
+          <div class="code-tabs" role="tablist" aria-label="Language">
+            <button class="code-tab" role="tab" type="button" data-tab="js">JS</button>
+            <button class="code-tab" role="tab" type="button" data-tab="python">Python</button>
+            <button class="code-tab" role="tab" type="button" data-tab="java">Java</button>
+          </div>
+          <button class="copy-btn" type="button" aria-label="Copy code">
+            <svg class="icon icon-copy"><use href="#i-copy"/></svg>
+            <svg class="icon icon-check"><use href="#i-check"/></svg>
+            <span class="copy-label" aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <div class="code-file"><svg class="icon"><use href="#i-file"/></svg><span class="code-file-name"></span></div>
+        <div class="code-panels">
+          <div class="code-panel" role="tabpanel" data-tab="js" data-lang="js" data-file="users.js"><pre tabindex="0"><code>// Fetch a list of users
+async function getUsers() {
+  const res = await fetch("/api/users");
+  return res.json();
+}</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="python" data-lang="python" data-file="users.py"><pre tabindex="0"><code># Fetch a list of users
+import requests
+
+def get_users():
+    res = requests.get("https://example.com/api/users")
+    return res.json()</code></pre></div>
+          <div class="code-panel" role="tabpanel" data-tab="java" data-lang="java" data-file="Users.java"><pre tabindex="0"><code>// Fetch a list of users
+public List&lt;User&gt; getUsers() {
+    return client.get("/api/users", 200);
+}</code></pre></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built by MetaSkillGroup. Vanilla HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
